@@ -101,7 +101,7 @@ jobs:
           VIDEO_FILE=$(find work_in -type f \( -iname "*.mkv" -o -iname "*.mp4" \) | head -n 1)
           echo "VIDEO_FILE=$VIDEO_FILE" >> $GITHUB_ENV
 
-      - name: Generate 1080p FrameVMax Review Video & Upload Public to YouTube
+      - name: Generate 1080p KinoZeth Review Video & Upload to YouTube
         env:
           MAL_ID: ${{ matrix.mal_id }}
           ANIME_TITLE: ${{ matrix.anime_title }}
