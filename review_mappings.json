@@ -68,5 +68,45 @@
         "quality": "1080p"
       }
     }
+  },
+  "61603": {
+    "title": "Aoashi Season 2",
+    "episodes": {
+      "11": {
+        "youtubeId": "I-kqDQtGi6A",
+        "url": "https://youtu.be/I-kqDQtGi6A",
+        "quality": "1080p"
+      }
+    }
+  },
+  "63367": {
+    "title": "Dragon Ball Super: Beerus Season 1",
+    "episodes": {
+      "10": {
+        "youtubeId": "Uu6Rv_luOm4",
+        "url": "https://youtu.be/Uu6Rv_luOm4",
+        "quality": "1080p"
+      }
+    }
+  },
+  "57612": {
+    "title": "A Returner's Magic Should Be Special Season 2",
+    "episodes": {
+      "11": {
+        "youtubeId": "c6o0DQZqWz8",
+        "url": "https://youtu.be/c6o0DQZqWz8",
+        "quality": "1080p"
+      }
+    }
+  },
+  "52480": {
+    "title": "The Detective Is Already Dead Season 2",
+    "episodes": {
+      "11": {
+        "youtubeId": "yG7t8w5oVmM",
+        "url": "https://youtu.be/yG7t8w5oVmM",
+        "quality": "1080p"
+      }
+    }
   }
 }
