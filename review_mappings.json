@@ -188,5 +188,15 @@
         "quality": "1080p"
       }
     }
+  },
+  "63801": {
+    "title": "Ranma ½ (2024) Season 3",
+    "episodes": {
+      "12": {
+        "youtubeId": "z6doy_7ZLgg",
+        "url": "https://youtu.be/z6doy_7ZLgg",
+        "quality": "1080p"
+      }
+    }
   }
 }
