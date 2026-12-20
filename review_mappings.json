@@ -198,5 +198,15 @@
         "quality": "1080p"
       }
     }
+  },
+  "61323": {
+    "title": "Blue Box Season 2",
+    "episodes": {
+      "11": {
+        "youtubeId": "Bc0pcz2c4ZU",
+        "url": "https://youtu.be/Bc0pcz2c4ZU",
+        "quality": "1080p"
+      }
+    }
   }
 }
