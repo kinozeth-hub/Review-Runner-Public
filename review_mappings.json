@@ -228,8 +228,8 @@
         "quality": "1080p"
       },
       "13": {
-        "youtubeId": "1DSZyIl91rg",
-        "url": "https://youtu.be/1DSZyIl91rg",
+        "youtubeId": "ijDwvu_eijA",
+        "url": "https://youtu.be/ijDwvu_eijA",
         "quality": "1080p"
       }
     }
@@ -250,6 +250,36 @@
       "11": {
         "youtubeId": "Bc0pcz2c4ZU",
         "url": "https://youtu.be/Bc0pcz2c4ZU",
+        "quality": "1080p"
+      }
+    }
+  },
+  "59787": {
+    "title": "Romelia War Chronicle Season 1",
+    "episodes": {
+      "12": {
+        "youtubeId": "lcoblqsYA1A",
+        "url": "https://youtu.be/lcoblqsYA1A",
+        "quality": "1080p"
+      }
+    }
+  },
+  "56733": {
+    "title": "Magical★Explorer Season 1",
+    "episodes": {
+      "13": {
+        "youtubeId": "GY8gnVUUYY8",
+        "url": "https://youtu.be/GY8gnVUUYY8",
+        "quality": "1080p"
+      }
+    }
+  },
+  "62922": {
+    "title": "Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest! Season 1",
+    "episodes": {
+      "12": {
+        "youtubeId": "3qF0MDmMN5A",
+        "url": "https://youtu.be/3qF0MDmMN5A",
         "quality": "1080p"
       }
     }
